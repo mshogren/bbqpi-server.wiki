@@ -6,6 +6,32 @@ Running the application in development
 * 
 * 
 * 
+*
+
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 * 
 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 # Development server
