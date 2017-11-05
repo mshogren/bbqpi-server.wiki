@@ -1,5 +1,6 @@
 [Home](.)
-* [Hardware](./Hardware)
-* Running the application in development
-* Running the application in a docker container
-* Running the application using resin.io
+[Hardware](./Hardware)
+[Running the application](./Running)
+* [In development](./Running#Development)
+* [In a Docker container](./Docker)
+* [Using resin.io](./Resin)
