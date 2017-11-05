@@ -1,4 +1,4 @@
-Home
+[Home](.)
 * Hardware
 * Running the application in development
 * Running the application in a docker container
