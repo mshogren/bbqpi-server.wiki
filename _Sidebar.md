@@ -1,4 +1,4 @@
-* [Home](./BBQ-Pi)<br/>
+* [Home](.)<br/>
 * [Hardware](./Hardware)<br/>
 * [Running the application](./Running-the-application)
   * [In development](./Running-the-application#development-server)
